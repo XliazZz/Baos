@@ -6,3 +6,6 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Material de marca (logos, historias): vive acá pero no va al repo
+/brand/
