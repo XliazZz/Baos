@@ -1,19 +1,14 @@
 import React from 'react';
 
+// Logo horizontal con las letras en trazos: berenjena en modo claro y blanco en modo oscuro (lo resuelve el propio SVG)
 const Logo = ({ compact = false }) => (
-  <span className="flex items-center gap-2.5">
-    {/* El SVG cambia solo el color del trazo en modo oscuro */}
-    <img
-      src="/logo.svg"
-      alt=""
-      width="711"
-      height="636"
-      className={`w-auto shrink-0 ${compact ? 'h-9' : 'h-12 transition group-hover:-rotate-6'}`}
-    />
-    <span className={`font-black tracking-tight text-stone-900 ${compact ? 'text-xl' : 'text-2xl transition group-hover:text-brand-600 dark:group-hover:text-brand-400'}`}>
-      Wow Bao<span className={compact ? '' : 'text-3xl leading-none text-brand-600 dark:text-brand-400'}>.</span>
-    </span>
-  </span>
+  <img
+    src="/logo-wowbao.svg"
+    alt="Wow Bao"
+    width="793"
+    height="122"
+    className={`w-auto shrink-0 ${compact ? 'h-7' : 'h-8 sm:h-9'}`}
+  />
 );
 
 export default Logo;

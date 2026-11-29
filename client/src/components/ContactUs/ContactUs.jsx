@@ -26,7 +26,7 @@ const ContactUs = () => (
               href={whatsappUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-brand-600 px-7 py-4 text-base font-bold text-white shadow-lg shadow-brand-600/30 transition hover:bg-brand-500 sm:w-auto"
+              className="mt-8 inline-flex w-full items-center justify-center gap-3 rounded-xl bg-accent px-7 py-4 text-base font-bold text-ink shadow-lg shadow-black/30 transition hover:brightness-110 sm:w-auto"
             >
               <span className="icon-[mdi--whatsapp] size-6" aria-hidden="true" />
               Escribir por WhatsApp
@@ -42,7 +42,7 @@ const ContactUs = () => (
                 <dt className="text-white/60">{channel.label}</dt>
                 <dd className="font-bold break-words text-white sm:text-right">
                   {channel.href ? (
-                    <a href={channel.href} className="transition hover:text-brand-400">
+                    <a href={channel.href} className="transition hover:text-accent">
                       {channel.value}
                     </a>
                   ) : (

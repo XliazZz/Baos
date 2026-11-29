@@ -31,7 +31,7 @@ const AboutUs = () => (
                 className="h-64 w-full rounded-2xl border border-stone-200 object-cover shadow-card"
               />
               <p className="rounded-2xl bg-ink p-5 text-white shadow-xl">
-                <span className="block text-3xl font-black text-brand-500">+3.000</span>
+                <span className="block text-3xl font-black text-accent">+3.000</span>
                 <span className="mt-1 block text-sm font-semibold text-white/85">baos semanales</span>
                 <span className="mt-0.5 block text-xs text-white/60">para restaurantes de CABA</span>
               </p>

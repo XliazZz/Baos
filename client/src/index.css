@@ -9,40 +9,43 @@
   src: url('/fonts/jakarta/plus-jakarta-sans-latin-var.woff2') format('woff2');
 }
 
-/* Tokens del diseño de Stitch: terracota de marca sobre neutros "stone" de Tailwind */
+/* Tokens de la marca Wow Bao (brand/README.md): escala berenjena, fondo crema, tinta y pistacho de acento sobre neutros "stone" */
 @theme {
   --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
 
-  --color-brand-50: #fdf7f4;
-  --color-brand-100: #fbece7;
-  --color-brand-200: #f7d6cb;
-  --color-brand-300: #efb8a6;
-  --color-brand-400: #e47a5c;
-  --color-brand-500: #d94e28;
-  --color-brand-600: #c23e19;
-  --color-brand-700: #a43212;
-  --color-brand-800: #85280e;
-  --color-brand-900: #6c210c;
+  --color-brand-50: #f8f3f9;
+  --color-brand-100: #efe5f2;
+  --color-brand-200: #dccae3;
+  --color-brand-300: #c0a2cb;
+  --color-brand-400: #8d6a9b;
+  --color-brand-500: #5b3b68;
+  --color-brand-600: #3e2246;
+  --color-brand-700: #33193a;
+  --color-brand-800: #2a1430;
+  --color-brand-900: #1f0f24;
 
-  --color-canvas: #faf8f5;
+  /* Pistacho: solo acento sobre paneles oscuros (bg-ink), nunca en el logo */
+  --color-accent: #a6c46a;
+
+  --color-canvas: #f7eedf;
   --color-surface: #fff;
-  --color-ink: #1c1917;
+  --color-ink: #2a1730;
 
   --shadow-subtle: 0 4px 20px -2px rgb(0 0 0 / 0.05);
   --shadow-card: 0 10px 30px -4px rgb(0 0 0 / 0.06);
-  --shadow-hover: 0 20px 35px -4px rgb(194 62 25 / 0.12);
+  --shadow-hover: 0 20px 35px -4px rgb(62 34 70 / 0.14);
 
   --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 /* Modo oscuro según el sistema: se invierte la escala stone y se oscurecen los tintes de marca,
    así text-stone-900, bg-stone-50, bg-brand-50, etc. se adaptan sin repetir clases dark: en cada componente.
-   Los botones bg-brand-600 y los paneles bg-ink con texto blanco quedan iguales */
+   Los botones bg-brand-600 se aclaran para no perderse sobre el fondo oscuro */
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-canvas: #121010;
-    --color-surface: #1c1917;
-    --color-ink: #0c0a09;
+    --color-canvas: #141016;
+    --color-surface: #1e1822;
+    --color-ink: #0d0a0f;
 
     --color-stone-50: #231f1d;
     --color-stone-100: #292524;
@@ -55,11 +58,14 @@
     --color-stone-800: #e7e5e4;
     --color-stone-900: #f5f5f4;
 
-    --color-brand-50: #2a1913;
-    --color-brand-100: #3a1f15;
-    --color-brand-200: #55291a;
-    --color-brand-300: #7a3a24;
-    --color-brand-700: #f29c83;
+    --color-brand-50: #261a2b;
+    --color-brand-100: #30213a;
+    --color-brand-200: #45304f;
+    --color-brand-300: #634670;
+    --color-brand-400: #c4a6d0;
+    --color-brand-500: #8a68a0;
+    --color-brand-600: #6e4d82;
+    --color-brand-700: #dcc6e5;
 
     --color-emerald-50: #0f2a20;
     --color-emerald-200: #1d4d3a;
@@ -159,7 +165,7 @@
     color: rgb(255 255 255 / 0.8);
 
     &::before {
-      background-color: var(--color-brand-500);
+      background-color: var(--color-accent);
     }
   }
 
