@@ -10,6 +10,7 @@ import ContactUs from './components/ContactUs/ContactUs';
 import Footer from './components/Footer/Footer';
 import FloatButton from './components/FloatButton/FloatButton';
 import { initReveal } from './utils/reveal';
+import { Analytics } from "@vercel/analytics/react"
 
 function App() {
   // Después de que React dibuja (o hidrata) la página
@@ -32,6 +33,7 @@ function App() {
       </main>
       <Footer />
       <FloatButton />
+      <Analytics />
     </>
   );
 }
