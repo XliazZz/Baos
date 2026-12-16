@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { NavBar } from './components/Navbar';
 import Hero from './components/Hero/Hero';
 import Highlights from './components/Highlights/Highlights';
@@ -32,6 +33,7 @@ function App() {
       </main>
       <Footer />
       <FloatButton />
+      <Analytics />
     </>
   );
 }
